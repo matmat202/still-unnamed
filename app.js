@@ -216,6 +216,16 @@ function geneHTML(g) {
     + `<ul class="hist">${story(g).map(l => `<li>${esc(l)}</li>`).join("")}</ul>`;
 }
 
+// A miss says what was searched (only the genes that ever had a placeholder symbol), so a
+// typo or a gene that always had a real name is not left at a dead end: HGNC's own search
+// finds every approved, previous and alias symbol.
+function missHTML(t, n) {
+  const T = esc(t.toUpperCase());
+  const link = `https://www.genenames.org/tools/search/#!/?query=${esc(encodeURIComponent(t))}`;
+  return `<p class="muted">${T} was never a placeholder symbol: it is not one of the ${fmt(n)} protein-coding genes that ever had one.</p>`
+    + `<p><a class="hgnc-search" href="${link}">Look up ${T} on HGNC</a></p>`;
+}
+
 async function main() {
   const site = await (await fetch("data/site.json")).json();
   document.getElementById("still").textContent = fmt(site.still);
@@ -259,7 +269,7 @@ async function main() {
     out.innerHTML = !t ? "" : g ? geneHTML(g)
         + (hits.length ? `<p class="muted">Also starting with ${T}:</p>` + hitsHTML(hits, 6) : "")
       : hits.length ? `<p class="muted">${fmt(hits.length)} gene${hits.length > 1 ? "s" : ""} start${hits.length > 1 ? "" : "s"} with ${T}:</p>` + hitsHTML(hits, HITS)
-      : `<span class="muted">${T} was never a placeholder-named protein-coding gene.</span>`;
+      : missHTML(t, genes.length);
     // the address names the gene on screen, so it can be bookmarked, shared or reloaded;
     // replaceState, so typing a symbol does not stack one Back step per keystroke
     const want = g ? "#" + encodeURIComponent(g.s) : "";
