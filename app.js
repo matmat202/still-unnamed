@@ -292,6 +292,7 @@ async function main() {
   // tap a gene to open its history in the lookup above
   const rows = byChrom(await load()), chr = document.getElementById("chroms"), list = document.getElementById("chrom-list");
   chr.innerHTML = chromHTML(rows);
+  document.getElementById("csv").textContent = `Download all ${fmt(site.still)} as a spreadsheet (CSV): symbol, name, location, date approved, HGNC link`;
   chr.addEventListener("click", e => {
     const b = e.target.closest("button[data-chr]");
     if (!b) return;

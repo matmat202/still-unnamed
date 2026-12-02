@@ -1,0 +1,386 @@
+symbol,name,kind,location,date_approved,hgnc_id,hgnc_url
+C10orf105,chromosome 10 open reading frame 105,C#orf#,10q22.1,2004-05-27,HGNC:20304,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20304
+C10orf120,chromosome 10 open reading frame 120,C#orf#,10q26.13,2004-05-27,HGNC:25707,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25707
+C10orf126,chromosome 10 open reading frame 126,C#orf#,10p12.1,2004-04-28,HGNC:28693,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28693
+C10orf143,chromosome 10 open reading frame 143,C#orf#,10q26.3,2013-06-06,HGNC:48677,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:48677
+C10orf53,chromosome 10 open reading frame 53,C#orf#,10q11.23,2004-05-27,HGNC:27421,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27421
+C10orf62,chromosome 10 open reading frame 62,C#orf#,10q24.2,2004-05-27,HGNC:23294,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23294
+C10orf67,chromosome 10 open reading frame 67,C#orf#,10p12.2,2004-02-04,HGNC:28716,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28716
+C10orf71,chromosome 10 open reading frame 71,C#orf#,10q11.23,2004-02-05,HGNC:26973,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26973
+C10orf88,chromosome 10 open reading frame 88,C#orf#,10q26.13,2004-03-16,HGNC:25822,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25822
+C10orf90,chromosome 10 open reading frame 90,C#orf#,10q26.2,2004-03-16,HGNC:26563,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26563
+C10orf95,chromosome 10 open reading frame 95,C#orf#,10q24.32,2004-04-07,HGNC:25880,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25880
+C11orf16,chromosome 11 open reading frame 16,C#orf#,11p15.4,2000-07-31,HGNC:1169,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1169
+C11orf21,chromosome 11 open reading frame 21,C#orf#,11p15.5,2001-10-05,HGNC:13231,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13231
+C11orf24,chromosome 11 open reading frame 24,C#orf#,11q13.2,2000-05-23,HGNC:1174,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1174
+C11orf42,chromosome 11 open reading frame 42,C#orf#,11p15.4,2005-10-14,HGNC:28541,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28541
+C11orf52,chromosome 11 open reading frame 52,C#orf#,11q23.1,2006-02-06,HGNC:30531,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30531
+C11orf58,chromosome 11 open reading frame 58,C#orf#,11p15.2,2006-03-09,HGNC:16990,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16990
+C11orf65,chromosome 11 open reading frame 65,C#orf#,11q22.3,2006-03-10,HGNC:28519,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28519
+C11orf68,chromosome 11 open reading frame 68,C#orf#,11q13.1,2006-03-15,HGNC:28801,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28801
+C11orf71,chromosome 11 open reading frame 71,C#orf#,11q23.2,2006-03-15,HGNC:25937,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25937
+C11orf86,chromosome 11 open reading frame 86,C#orf#,11q13.2,2008-07-18,HGNC:34442,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34442
+C11orf87,chromosome 11 open reading frame 87,C#orf#,11q22.3,2008-07-22,HGNC:33788,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33788
+C11orf91,chromosome 11 open reading frame 91,C#orf#,11p13,2008-09-16,HGNC:34444,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34444
+C11orf96,chromosome 11 open reading frame 96,C#orf#,11p11.2,2010-07-20,HGNC:38675,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:38675
+C11orf97,chromosome 11 open reading frame 97,C#orf#,11q21,2014-01-10,HGNC:49544,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:49544
+C11orf98,chromosome 11 open reading frame 98,C#orf#,11q12.3,2014-10-10,HGNC:51238,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:51238
+C12orf42,chromosome 12 open reading frame 42,C#orf#,12q23.2,2006-01-23,HGNC:24729,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24729
+C12orf43,chromosome 12 open reading frame 43,C#orf#,12q24.31,2006-01-23,HGNC:25719,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25719
+C12orf56,chromosome 12 open reading frame 56,C#orf#,12q14.2,2006-01-26,HGNC:26967,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26967
+C12orf57,chromosome 12 open reading frame 57,C#orf#,12p13.31,2006-01-27,HGNC:29521,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29521
+C12orf60,chromosome 12 open reading frame 60,C#orf#,12p12.3,2006-02-10,HGNC:28726,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28726
+C12orf71,chromosome 12 open reading frame 71,C#orf#,12p11.23,2008-07-25,HGNC:34452,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34452
+C12orf75,chromosome 12 open reading frame 75,C#orf#,12q23.3,2009-03-04,HGNC:35164,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:35164
+C12orf76,chromosome 12 open reading frame 76,C#orf#,12q24.11,2009-04-14,HGNC:33790,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33790
+C13orf42,chromosome 13 open reading frame 42,C#orf#,13q14.3,2011-08-16,HGNC:42693,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:42693
+C13orf46,chromosome 13 open reading frame 46,C#orf#,13q34,2017-11-30,HGNC:53786,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:53786
+C14orf119,chromosome 14 open reading frame 119,C#orf#,14q11.2,2003-01-17,HGNC:20270,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20270
+C14orf132,chromosome 14 open reading frame 132,C#orf#,14q32.2,2003-01-28,HGNC:20346,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20346
+C14orf180,chromosome 14 open reading frame 180,C#orf#,14q32.33,2007-11-21,HGNC:33795,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33795
+C14orf39,chromosome 14 open reading frame 39,C#orf#,14q23.1,2003-01-13,HGNC:19849,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19849
+C14orf93,chromosome 14 open reading frame 93,C#orf#,14q11.2,2002-12-19,HGNC:20162,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20162
+C15orf40,chromosome 15 open reading frame 40,C#orf#,15q25.2,2005-10-24,HGNC:28443,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28443
+C15orf61,chromosome 15 open reading frame 61,C#orf#,15q23,2008-07-25,HGNC:34453,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34453
+C15orf62,chromosome 15 open reading frame 62,C#orf#,15q15.1,2008-08-07,HGNC:34489,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34489
+C16orf46,chromosome 16 open reading frame 46,C#orf#,16q23.2,2005-02-10,HGNC:26525,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26525
+C16orf54,chromosome 16 open reading frame 54,C#orf#,16p11.2,2005-04-12,HGNC:26649,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26649
+C16orf78,chromosome 16 open reading frame 78,C#orf#,16q12.1,2006-08-01,HGNC:28479,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28479
+C16orf82,chromosome 16 open reading frame 82,C#orf#,16p12.1,2007-08-23,HGNC:30755,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30755
+C16orf86,chromosome 16 open reading frame 86,C#orf#,16q22.1,2008-02-22,HGNC:33755,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33755
+C16orf89,chromosome 16 open reading frame 89,C#orf#,16p13.3,2008-07-25,HGNC:28687,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28687
+C16orf90,chromosome 16 open reading frame 90,C#orf#,16p13.3,2008-07-25,HGNC:34455,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34455
+C16orf95,chromosome 16 open reading frame 95,C#orf#,16q24.2,2011-05-23,HGNC:40033,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40033
+C16orf96,chromosome 16 open reading frame 96,C#orf#,16p13.3,2011-08-04,HGNC:40031,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40031
+C17orf100,chromosome 17 open reading frame 100,C#orf#,17p13.1,2008-08-12,HGNC:34494,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34494
+C17orf107,chromosome 17 open reading frame 107,C#orf#,17p13.2,2009-09-30,HGNC:37238,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:37238
+C17orf113,chromosome 17 open reading frame 113,C#orf#,17q21.2,2017-04-07,HGNC:53437,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:53437
+C17orf114,chromosome 17 open reading frame 114,C#orf#,17p13.2,2020-11-04,HGNC:55343,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:55343
+C17orf58,chromosome 17 open reading frame 58,C#orf#,17q24.2,2005-12-15,HGNC:27568,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27568
+C17orf67,chromosome 17 open reading frame 67,C#orf#,17q22,2005-12-16,HGNC:27900,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27900
+C17orf75,chromosome 17 open reading frame 75,C#orf#,17q11.2,2006-01-12,HGNC:30173,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30173
+C17orf78,chromosome 17 open reading frame 78,C#orf#,17q12,2006-01-24,HGNC:26831,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26831
+C18orf32,chromosome 18 open reading frame 32,C#orf#,18q21.1,2007-08-02,HGNC:31690,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:31690
+C18orf54,chromosome 18 open reading frame 54,C#orf#,18q21.2,2005-01-04,HGNC:13796,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13796
+C18orf63,chromosome 18 open reading frame 63,C#orf#,18q22.3,2011-05-19,HGNC:40037,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40037
+C19orf12,chromosome 19 open reading frame 12,C#orf#,19q12,2004-02-11,HGNC:25443,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25443
+C19orf18,chromosome 19 open reading frame 18,C#orf#,19q13.43,2004-02-19,HGNC:28642,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28642
+C19orf25,chromosome 19 open reading frame 25,C#orf#,19p13.3,2004-03-16,HGNC:26711,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26711
+C19orf33,chromosome 19 open reading frame 33,C#orf#,19q13.2,2004-04-28,HGNC:16668,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16668
+C19orf38,chromosome 19 open reading frame 38,C#orf#,19p13.2,2008-04-14,HGNC:34073,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34073
+C19orf44,chromosome 19 open reading frame 44,C#orf#,19p13.11,2006-06-19,HGNC:26141,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26141
+C19orf47,chromosome 19 open reading frame 47,C#orf#,19q13.2,2006-07-12,HGNC:26723,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26723
+C19orf53,chromosome 19 open reading frame 53,C#orf#,19p13.13,2006-08-08,HGNC:24991,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24991
+C19orf67,chromosome 19 open reading frame 67,C#orf#,19p13.12,2008-07-02,HGNC:34354,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34354
+C19orf73,chromosome 19 open reading frame 73,C#orf#,19q13.33,2009-04-06,HGNC:25534,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25534
+C19orf81,chromosome 19 open reading frame 81,C#orf#,19q13.33,2011-08-15,HGNC:40041,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40041
+C19orf84,chromosome 19 open reading frame 84,C#orf#,19q13.41,2014-01-02,HGNC:27112,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27112
+C19orf85,chromosome 19 open reading frame 85,C#orf#,19q13.42,2017-08-14,HGNC:53653,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:53653
+C1orf105,chromosome 1 open reading frame 105,C#orf#,1q24.3,2005-06-03,HGNC:29591,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29591
+C1orf115,chromosome 1 open reading frame 115,C#orf#,1q41,2005-06-10,HGNC:25873,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25873
+C1orf116,chromosome 1 open reading frame 116,C#orf#,1q32.1,2005-06-30,HGNC:28667,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28667
+C1orf122,chromosome 1 open reading frame 122,C#orf#,1p34.3,2005-06-21,HGNC:24789,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24789
+C1orf141,chromosome 1 open reading frame 141,C#orf#,1p31.3,2005-07-08,HGNC:32044,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32044
+C1orf146,chromosome 1 open reading frame 146,C#orf#,1p22.1,2005-07-11,HGNC:24032,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24032
+C1orf159,chromosome 1 open reading frame 159,C#orf#,1p36.33,2005-07-15,HGNC:26062,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26062
+C1orf162,chromosome 1 open reading frame 162,C#orf#,1p13.2,2005-07-15,HGNC:28344,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28344
+C1orf167,chromosome 1 open reading frame 167,C#orf#,1p36.22,2005-07-20,HGNC:25262,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25262
+C1orf174,chromosome 1 open reading frame 174,C#orf#,1p36.32,2005-07-21,HGNC:27915,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27915
+C1orf185,chromosome 1 open reading frame 185,C#orf#,1p32.3,2005-08-11,HGNC:28096,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28096
+C1orf198,chromosome 1 open reading frame 198,C#orf#,1q42.2,2006-02-15,HGNC:25900,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25900
+C1orf202,chromosome 1 open reading frame 202,C#orf#,1q44,2023-03-13,HGNC:56760,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:56760
+C1orf21,chromosome 1 open reading frame 21,C#orf#,1q25.3,2001-04-27,HGNC:15494,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15494
+C1orf210,chromosome 1 open reading frame 210,C#orf#,1p34.2,2006-03-22,HGNC:28755,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28755
+C1orf216,chromosome 1 open reading frame 216,C#orf#,1p34.3,2007-07-10,HGNC:26800,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26800
+C1orf226,chromosome 1 open reading frame 226,C#orf#,1q23.3,2008-09-22,HGNC:34351,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34351
+C1orf232,chromosome 1 open reading frame 230,C#orf#,1p36.11,2017-03-31,HGNC:53426,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:53426
+C1orf35,chromosome 1 open reading frame 35,C#orf#,1q42.13,2002-08-19,HGNC:19032,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19032
+C1orf50,chromosome 1 open reading frame 50,C#orf#,1p34.2,2005-01-31,HGNC:28795,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28795
+C1orf52,chromosome 1 open reading frame 52,C#orf#,1p22.3,2005-02-09,HGNC:24871,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24871
+C1orf53,chromosome 1 open reading frame 53,C#orf#,1q31.3,2005-05-19,HGNC:30003,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30003
+C1orf54,chromosome 1 open reading frame 54,C#orf#,1q21.2,2005-04-21,HGNC:26258,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26258
+C1orf56,chromosome 1 open reading frame 56,C#orf#,1q21.3,2005-04-22,HGNC:26045,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26045
+C1orf74,chromosome 1 open reading frame 74,C#orf#,1q32.2,2005-05-19,HGNC:26319,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26319
+C1orf87,chromosome 1 open reading frame 87,C#orf#,1p32.1,2005-05-27,HGNC:28547,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28547
+C1orf94,chromosome 1 open reading frame 94,C#orf#,1p35.1,2005-05-31,HGNC:28250,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28250
+C20orf141,chromosome 20 open reading frame 141,C#orf#,20p13,2001-07-17,HGNC:16134,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16134
+C20orf144,chromosome 20 open reading frame 144,C#orf#,20q11.22,2001-07-17,HGNC:16137,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16137
+C20orf173,chromosome 20 open reading frame 173,C#orf#,20q11.22,2001-07-17,HGNC:16166,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16166
+C20orf202,chromosome 20 open reading frame 202,C#orf#,20p13,2009-09-10,HGNC:37254,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:37254
+C20orf203,chromosome 20 open reading frame 203,C#orf#,20q11.21,2010-04-01,HGNC:26592,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26592
+C20orf204,chromosome 20 open reading frame 204,C#orf#,20q13.33,2006-08-24,HGNC:27655,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27655
+C20orf96,chromosome 20 open reading frame 96,C#orf#,20p13,2001-07-17,HGNC:16227,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16227
+C21orf140,chromosome 21 open reading frame 140,C#orf#,21q22.12,2013-11-05,HGNC:39602,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:39602
+C21orf58,chromosome 21 open reading frame 58,C#orf#,21q22.3,2000-05-23,HGNC:1300,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1300
+C21orf91,chromosome 21 open reading frame 91,C#orf#,21q21.1,2001-08-24,HGNC:16459,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16459
+C22orf15,chromosome 22 open reading frame 15,C#orf#,22q11.23,2004-06-24,HGNC:15558,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15558
+C22orf23,chromosome 22 open reading frame 23,C#orf#,22q13.1,2002-04-30,HGNC:18589,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18589
+C22orf31,chromosome 22 open reading frame 31,C#orf#,22q12.1,2006-07-05,HGNC:26931,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26931
+C22orf39,chromosome 22 open reading frame 39,C#orf#,22q11.21,2007-12-06,HGNC:27012,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27012
+C22orf42,chromosome 22 open reading frame 42,C#orf#,22q12.3,2009-03-05,HGNC:27160,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27160
+C2orf15,chromosome 2 open reading frame 15,C#orf#,2q11.2,2004-01-09,HGNC:28436,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28436
+C2orf42,chromosome 2 open reading frame 42,C#orf#,2p13.3,2006-07-26,HGNC:26056,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26056
+C2orf66,chromosome 2 open reading frame 66,C#orf#,2q33.1,2007-12-18,HGNC:33809,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33809
+C2orf68,chromosome 2 open reading frame 68,C#orf#,2p11.2,2008-07-02,HGNC:34353,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34353
+C2orf69,chromosome 2 open reading frame 69,C#orf#,2q33.1,2008-07-02,HGNC:26799,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26799
+C2orf72, chromosome 2 open reading frame 72 ,C#orf#,2q37.1,2008-07-07,HGNC:27418,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27418
+C2orf76,chromosome 2 open reading frame 76,C#orf#,2q14.2,2008-07-10,HGNC:27017,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27017
+C2orf78,chromosome 2 open reading frame 78,C#orf#,2p13.1,2008-07-18,HGNC:34349,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34349
+C2orf80,chromosome 2 open reading frame 80,C#orf#,2q33.3,2008-07-18,HGNC:34352,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34352
+C2orf81,chromosome 2 open reading frame 81,C#orf#,2p13.1,2008-07-18,HGNC:34350,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34350
+C2orf92,chromosome 2 open reading frame 92,C#orf#,2q11.2,2013-10-15,HGNC:49272,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:49272
+C3orf18,chromosome 3 open reading frame 18,C#orf#,3p21.31,2005-01-10,HGNC:24837,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24837
+C3orf22,chromosome 3 open reading frame 22,C#orf#,3q21.3,2005-04-08,HGNC:28534,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28534
+C3orf38,chromosome 3 open reading frame 38,C#orf#,3p11.1,2006-01-05,HGNC:28384,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28384
+C3orf49,chromosome 3 open reading frame 49,C#orf#,3p14.1,2006-01-16,HGNC:25190,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25190
+C3orf52,chromosome 3 open reading frame 52,C#orf#,3q13.2,2006-01-30,HGNC:26255,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26255
+C3orf62,chromosome 3 open reading frame 62,C#orf#,3p21.31,2006-02-09,HGNC:24771,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24771
+C3orf70,chromosome 3 open reading frame 70,C#orf#,3q27.2,2008-06-13,HGNC:33731,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33731
+C3orf80,chromosome 3 open reading frame 80,C#orf#,3q25.33,2011-08-15,HGNC:40048,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40048
+C3orf85,chromosome 3 open reading frame 85,C#orf#,3q13.13,2017-05-31,HGNC:53432,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:53432
+C4orf17,chromosome 4 open reading frame 17,C#orf#,4q23,2004-11-26,HGNC:25274,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25274
+C4orf33,chromosome 4 open reading frame 33,C#orf#,4q28.2,2006-08-18,HGNC:27025,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27025
+C4orf36,chromosome 4 open reading frame 36,C#orf#,4q21.3,2006-09-11,HGNC:28386,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28386
+C4orf46,chromosome 4 open reading frame 46,C#orf#,4q32.1,2008-07-14,HGNC:27320,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27320
+C4orf50,chromosome 4 open reading frame 50,C#orf#,4p16.2-p16.1,2009-04-14,HGNC:33766,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33766
+C4orf51,chromosome 4 open reading frame 51,C#orf#,4q31.21,2009-09-09,HGNC:37264,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:37264
+C4orf54,chromosome 4 open reading frame 54,C#orf#,4q23,2018-02-16,HGNC:27741,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27741
+C5orf15,chromosome 5 open reading frame 15,C#orf#,5q31.1,2004-04-27,HGNC:20656,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20656
+C5orf22,chromosome 5 open reading frame 22,C#orf#,5p13.3,2006-03-24,HGNC:25639,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25639
+C5orf24,chromosome 5 open reading frame 24,C#orf#,5q31.1,2006-04-03,HGNC:26746,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26746
+C5orf34,chromosome 5 open reading frame 34,C#orf#,5p12,2006-10-26,HGNC:24738,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24738
+C5orf46,chromosome 5 open reading frame 46,C#orf#,5q32,2008-07-14,HGNC:33768,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33768
+C5orf47,chromosome 5 open reading frame 47,C#orf#,5q35.2,2008-07-14,HGNC:27026,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27026
+C5orf52,chromosome 5 open reading frame 52,C#orf#,5q33.3,2008-09-11,HGNC:35121,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:35121
+C5orf58,chromosome 5 open reading frame 58,C#orf#,5q35.1,2009-09-30,HGNC:37272,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:37272
+C5orf63,chromosome 5 open reading frame 63,C#orf#,5q23.2,2011-05-05,HGNC:40051,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40051
+C6orf118,chromosome 6 open reading frame 118,C#orf#,6q27,2003-05-29,HGNC:21233,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21233
+C6orf120,chromosome 6 open reading frame 120,C#orf#,6q27,2003-12-01,HGNC:21247,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21247
+C6orf132,chromosome 6 open reading frame 132,C#orf#,6p21.1,2003-11-26,HGNC:21288,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21288
+C6orf136,chromosome 6 open reading frame 136,C#orf#,6p21.33,2003-06-02,HGNC:21301,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21301
+C6orf141,chromosome 6 open reading frame 141,C#orf#,6p12.3,2003-06-09,HGNC:21351,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21351
+C6orf15,chromosome 6 open reading frame 15,C#orf#,6p21.33,2002-11-18,HGNC:13927,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13927
+C6orf163,chromosome 6 open reading frame 163,C#orf#,6q15,2003-06-12,HGNC:21403,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21403
+C6orf47,chromosome 6 open reading frame 47,C#orf#,6p21.33,2002-08-13,HGNC:19076,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19076
+C6orf52,chromosome 6 open reading frame 52,C#orf#,6p24.2,2003-04-16,HGNC:20881,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20881
+C6orf58,chromosome 6 open reading frame 58,C#orf#,6q22.33,2003-04-24,HGNC:20960,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20960
+C6orf62,chromosome 6 open reading frame 62,C#orf#,6p22.3,2003-05-01,HGNC:20998,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20998
+C6orf89,chromosome 6 open reading frame 89,C#orf#,6p21.2,2003-05-20,HGNC:21114,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21114
+C7orf25,chromosome 7 open reading frame 25,C#orf#,7p14.1,2003-07-14,HGNC:21703,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21703
+C7orf33,chromosome 7 open reading frame 33,C#orf#,7q36.1,2003-07-14,HGNC:21724,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21724
+C7orf57,chromosome 7 open reading frame 57,C#orf#,7p12.3,2007-10-17,HGNC:22247,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:22247
+C7orf78,chromosome 7 open reading frame 78,C#orf#,7p21.3,2024-02-22,HGNC:55185,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:55185
+C8orf33,chromosome 8 open reading frame 33,C#orf#,8q24.3,2005-07-19,HGNC:26104,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26104
+C8orf34,chromosome 8 open reading frame 34,C#orf#,8q13.2,2005-07-20,HGNC:30905,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30905
+C8orf48,chromosome 8 open reading frame 48,C#orf#,8p22,2005-08-11,HGNC:26345,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26345
+C8orf58,chromosome 8 open reading frame 58,C#orf#,8p21.3,2005-09-02,HGNC:32233,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32233
+C8orf74,chromosome 8 open reading frame 74,C#orf#,8p23.1,2005-09-23,HGNC:32296,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32296
+C8orf76,chromosome 8 open reading frame 76,C#orf#,8q24.13,2005-09-23,HGNC:25924,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25924
+C8orf82,chromosome 8 open reading frame 82,C#orf#,8q24.3,2008-07-18,HGNC:33826,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33826
+C8orf88,chromosome 8 open reading frame 88,C#orf#,8q21.3,2013-11-05,HGNC:44672,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:44672
+C8orf89,chromosome 8 open reading frame 89,C#orf#,8q21.11,2014-09-17,HGNC:51258,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:51258
+C8orf90,chromosome 8 open reading frame 90,C#orf#,8q24.3,2022-08-24,HGNC:56305,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:56305
+C9orf152,chromosome 9 open reading frame 152,C#orf#,9q31.3,2004-04-20,HGNC:31455,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:31455
+C9orf153,chromosome 9 open reading frame 153,C#orf#,9q21.33,2004-04-20,HGNC:31456,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:31456
+C9orf40,chromosome 9 open reading frame 40,C#orf#,9q21.13,2003-11-18,HGNC:23433,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23433
+C9orf43,chromosome 9 open reading frame 43,C#orf#,9q32,2003-11-24,HGNC:23570,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23570
+C9orf50,chromosome 9 open reading frame 50,C#orf#,9q34.11,2005-12-22,HGNC:23677,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23677
+C9orf57,chromosome 9 open reading frame 57,C#orf#,9q21.13,2004-01-06,HGNC:27037,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27037
+C9orf72,C9orf72-SMCR8 complex subunit,C#orf#,9p21.2,2004-01-06,HGNC:28337,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28337
+C9orf78,chromosome 9 open reading frame 78,C#orf#,9q34.11,2004-01-27,HGNC:24932,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24932
+C9orf85,chromosome 9 open reading frame 85,C#orf#,9q21.13,2004-02-06,HGNC:28784,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28784
+CXorf38,chromosome X open reading frame 38,C#orf#,Xp11.4,2004-09-02,HGNC:28589,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28589
+CXorf49,chromosome X open reading frame 49,C#orf#,Xq13.1,2008-01-24,HGNC:30891,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30891
+CXorf58,chromosome X open reading frame 58,C#orf#,Xp22.11,2006-07-11,HGNC:26356,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26356
+CXorf65,chromosome X open reading frame 65,C#orf#,Xq13.1,2009-03-06,HGNC:33713,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33713
+CXorf66,chromosome X open reading frame 66,C#orf#,Xq27.1,2009-03-20,HGNC:33743,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33743
+FAM107A,family with sequence similarity 107 member A,FAM#,3p14.3-p14.2,2006-01-17,HGNC:30827,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30827
+FAM107B,family with sequence similarity 107 member B,FAM#,10p13,2003-12-04,HGNC:23726,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23726
+FAM110A,family with sequence similarity 110 member A,FAM#,20p13,2001-07-17,HGNC:16188,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16188
+FAM110B,family with sequence similarity 110 member B,FAM#,8q12.1,2005-09-22,HGNC:28587,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28587
+FAM110C,family with sequence similarity 110 member C,FAM#,2p25.3,2007-03-21,HGNC:33340,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33340
+FAM110D,family with sequence similarity 110 member D,FAM#,1p36.11,2005-07-26,HGNC:25860,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25860
+FAM111A,FAM111 trypsin like peptidase A,FAM#,11q12.1,2006-02-06,HGNC:24725,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24725
+FAM111B,FAM111 trypsin like peptidase B,FAM#,11q12.1,2006-02-06,HGNC:24200,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24200
+FAM114A1,family with sequence similarity 114 member A1,FAM#,4p14,2006-09-21,HGNC:25087,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25087
+FAM114A2,family with sequence similarity 114 member A2,FAM#,5q33.2,1999-07-22,HGNC:1333,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1333
+FAM117A,family with sequence similarity 117 member A,FAM#,17q21.33,2006-04-26,HGNC:24179,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24179
+FAM117B,family with sequence similarity 117 member B,FAM#,2q33.2,2001-01-26,HGNC:14440,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:14440
+FAM120A,family with sequence similarity 120 member A,FAM#,9q22.31,2002-10-09,HGNC:13247,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13247
+FAM120B,family with sequence similarity 120 member B,FAM#,6q27,2003-11-21,HGNC:21109,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21109
+FAM120C,family with sequence similarity 120 member C,FAM#,Xp11.22,2004-05-12,HGNC:16949,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16949
+FAM124A,family with sequence similarity 124 member A,FAM#,13q14.3,2006-08-11,HGNC:26413,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26413
+FAM124B,family with sequence similarity 124 member B,FAM#,2q36.2,2006-08-11,HGNC:26224,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26224
+FAM131A,family with sequence similarity 131 member A,FAM#,3q27.1,2006-01-06,HGNC:28308,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28308
+FAM131B,family with sequence similarity 131 member B,FAM#,7q34,2007-03-20,HGNC:22202,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:22202
+FAM131C,family with sequence similarity 131 member C,FAM#,1p36.13,2005-06-14,HGNC:26717,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26717
+FAM133A,family with sequence similarity 133 member A,FAM#,Xq21.32,2007-04-26,HGNC:26748,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26748
+FAM133B,family with sequence similarity 133 member B,FAM#,7q21.2,2007-04-26,HGNC:28629,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28629
+FAM135A,family with sequence similarity 135 member A,FAM#,6q13,2003-11-21,HGNC:21084,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21084
+FAM135B,family with sequence similarity 135 member B,FAM#,8q24.23,2007-05-11,HGNC:28029,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28029
+FAM13A,family with sequence similarity 13 member A,FAM#,4q22.1,2002-11-15,HGNC:19367,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19367
+FAM13B,family with sequence similarity 13 member B,FAM#,5q31.2,2000-07-21,HGNC:1335,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1335
+FAM13C,family with sequence similarity 13 member C,FAM#,10q21.1,2002-11-15,HGNC:19371,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19371
+FAM149A,family with sequence similarity 149 member A,FAM#,4q35.1,2007-11-14,HGNC:24527,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24527
+FAM149B1,family with sequence similarity 149 member B1,FAM#,10q22.2,2004-09-07,HGNC:29162,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29162
+FAM151A,family with sequence similarity 151 member A,FAM#,1p32.3,2005-07-26,HGNC:25032,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25032
+FAM151B,family with sequence similarity 151 member B,FAM#,5q14.1,2007-12-18,HGNC:33716,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33716
+FAM153A,family with sequence similarity 153 member A,FAM#,5q35.3,2008-01-09,HGNC:29940,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29940
+FAM153B,family with sequence similarity 153 member B,FAM#,5q35.2,2008-01-09,HGNC:27323,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27323
+FAM156A,family with sequence similarity 156 member A,FAM#,Xp11.22,2004-06-02,HGNC:30114,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30114
+FAM156B,family with sequence similarity 156 member B,FAM#,Xp11.22,2007-08-03,HGNC:31962,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:31962
+FAM161A,FAM161 centrosomal protein A,FAM#,2p15,2008-06-05,HGNC:25808,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25808
+FAM161B,FAM161 centrosomal protein B,FAM#,14q24.3,2002-11-27,HGNC:19854,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19854
+FAM162A,family with sequence similarity 162 member A,FAM#,3q21.1,2005-12-20,HGNC:17865,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:17865
+FAM162B,family with sequence similarity 162 member B,FAM#,6q22.1,2003-06-24,HGNC:21549,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21549
+FAM163A,family with sequence similarity 163 member A,FAM#,1q25.2,2005-05-19,HGNC:28274,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28274
+FAM163B,family with sequence similarity 163 member B,FAM#,9q34.2,2007-01-29,HGNC:33277,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33277
+FAM167A,family with sequence similarity 167 member A,FAM#,8p23.1,2001-04-25,HGNC:15549,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15549
+FAM167B,family with sequence similarity 167 member B,FAM#,1p35.2,2005-05-27,HGNC:28133,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28133
+FAM168A,family with sequence similarity 168 member A,FAM#,11q13.4,2006-02-03,HGNC:28999,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28999
+FAM168B,family with sequence similarity 168 member B,FAM#,2q21.1,2008-06-11,HGNC:27016,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27016
+FAM169A,family with sequence similarity 169 member A,FAM#,5q13.3,2008-06-11,HGNC:29138,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29138
+FAM170A,family with sequence similarity 170 member A,FAM#,5q23.1,2008-06-12,HGNC:27963,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27963
+FAM170B,family with sequence similarity 170 member B,FAM#,10q11.23,2004-02-05,HGNC:19736,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19736
+FAM171A1,family with sequence similarity 171 member A1,FAM#,10p13,2004-05-27,HGNC:23522,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23522
+FAM171A2,family with sequence similarity 171 member A2,FAM#,17q21.31,2008-06-16,HGNC:30480,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30480
+FAM171B,family with sequence similarity 171 member B,FAM#,2q32.1,2004-04-21,HGNC:29412,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29412
+FAM174A,family with sequence similarity 174 member A,FAM#,5q21.1,2006-05-23,HGNC:24943,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24943
+FAM174B,family with sequence similarity 174 member B,FAM#,15q26.1,2008-06-19,HGNC:34339,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34339
+FAM174C,family with sequence similarity 174 member C,FAM#,19p13.3,2004-03-16,HGNC:26073,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26073
+FAM177A1,family with sequence similarity 177 member A1,FAM#,14q13.2,2003-01-13,HGNC:19829,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19829
+FAM177B,family with sequence similarity 177 member B,FAM#,1q41,2008-07-09,HGNC:34395,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34395
+FAM178B,family with sequence similarity 178 member B,FAM#,2q11.2,2008-07-18,HGNC:28036,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28036
+FAM180A,family with sequence similarity 180 member A,FAM#,7q33,2008-07-21,HGNC:33773,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33773
+FAM180B,family with sequence similarity 180 member B,FAM#,11p11.2,2008-07-21,HGNC:34451,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34451
+FAM181A,family with sequence similarity 181 member A,FAM#,14q32.12,2004-06-11,HGNC:20491,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20491
+FAM181B,family with sequence similarity 181 member B,FAM#,11q14.1,2008-07-22,HGNC:28512,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28512
+FAM184A,family with sequence similarity 184 member A,FAM#,6q22.31,2003-04-30,HGNC:20991,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20991
+FAM184B,family with sequence similarity 184 member B,FAM#,4p15.32-p15.31,2008-08-14,HGNC:29235,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29235
+FAM185A,family with sequence similarity 185 member A,FAM#,7q22.1,2008-09-17,HGNC:22412,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:22412
+FAM186A,family with sequence similarity 186 member A,FAM#,12q13.12,2008-09-17,HGNC:26980,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26980
+FAM186B,family with sequence similarity 186 member B,FAM#,12q13.12,2006-01-10,HGNC:25296,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25296
+FAM187A,family with sequence similarity 187 member A,FAM#,17q21.31,2008-10-16,HGNC:35153,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:35153
+FAM187B,family with sequence similarity 187 member B,FAM#,19q13.12,2006-06-21,HGNC:26366,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26366
+FAM193A,family with sequence similarity 193 member A,FAM#,4p16.3,2003-01-08,HGNC:16822,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16822
+FAM193B,family with sequence similarity 193 member B,FAM#,5q35.3,2009-09-04,HGNC:25524,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25524
+FAM194C,family with sequence similarity 194 member C,FAM#,3p25.1,2005-01-19,HGNC:25320,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25320
+FAM199X,"family with sequence similarity 199, X-linked",FAM#,Xq22.2,2004-09-06,HGNC:25195,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25195
+FAM204A,family with sequence similarity 204 member A,FAM#,10q26.11,2004-03-16,HGNC:25794,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25794
+FAM209A,family with sequence similarity 209 member A,FAM#,20q13.31,2001-07-17,HGNC:16100,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16100
+FAM209B,family with sequence similarity 209 member B,FAM#,20q13.31,2001-07-17,HGNC:16101,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16101
+FAM20A,FAM20A golgi associated secretory pathway pseudokinase,FAM#,17q24.2,2003-09-03,HGNC:23015,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23015
+FAM20B,FAM20B glycosaminoglycan xylosylkinase,FAM#,1q25.2,2003-09-03,HGNC:23017,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23017
+FAM20C,FAM20C golgi associated secretory pathway kinase,FAM#,7p22.3,2003-09-03,HGNC:22140,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:22140
+FAM216A,family with sequence similarity 216 member A,FAM#,12q24.11,2006-01-04,HGNC:30180,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30180
+FAM216B,family with sequence similarity 216 member B,FAM#,13q14.11,2006-08-04,HGNC:26883,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26883
+FAM217A,family with sequence similarity 217 member A,FAM#,6p25.2,2003-06-10,HGNC:21362,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21362
+FAM217B,family with sequence similarity 217 member B,FAM#,20q13.33,2001-07-17,HGNC:16170,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16170
+FAM219A,family with sequence similarity 219 member A,FAM#,9p13.3,2002-12-03,HGNC:19920,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19920
+FAM219B,family with sequence similarity 219 member B,FAM#,15q24.1-q24.2,2004-01-08,HGNC:24695,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24695
+FAM220A,family with sequence similarity 220 member A,FAM#,7p22.1,2009-04-20,HGNC:22422,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:22422
+FAM221A,family with sequence similarity 221 member A,FAM#,7p15.3,2006-08-25,HGNC:27977,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:27977
+FAM221B,family with sequence similarity 221 member B,FAM#,9p13.3,2004-04-16,HGNC:30762,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30762
+FAM222A,family with sequence similarity 222 member A,FAM#,12q24.11,2006-01-20,HGNC:25915,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25915
+FAM222B,family with sequence similarity 222 member B,FAM#,17q11.2,2005-12-16,HGNC:25563,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25563
+FAM227A,family with sequence similarity 227 member A,FAM#,22q13.1,2012-07-04,HGNC:44197,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:44197
+FAM227B,family with sequence similarity 227 member B,FAM#,15q21.2,2005-10-20,HGNC:26543,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26543
+FAM228A,family with sequence similarity 228 member A,FAM#,2p23.3,2009-01-26,HGNC:34418,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34418
+FAM228B,family with sequence similarity 228 member B,FAM#,2p23.3,2012-07-04,HGNC:24736,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24736
+FAM229A,family with sequence similarity 229 member A,FAM#,1p35.1,2012-12-12,HGNC:44652,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:44652
+FAM229B,family with sequence similarity 229 member B,FAM#,6q21,2008-07-17,HGNC:33858,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33858
+FAM234A,family with sequence similarity 234 member A,FAM#,16p13.3,2000-12-21,HGNC:14163,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:14163
+FAM234B,family with sequence similarity 234 member B,FAM#,12p13.1,2006-01-23,HGNC:29288,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29288
+FAM236A,family with sequence similarity 236 member A,FAM#,Xq13.1,2012-08-02,HGNC:44268,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:44268
+FAM236B,family with sequence similarity 236 member B,FAM#,Xq13.1,2017-01-05,HGNC:52640,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:52640
+FAM236C,family with sequence similarity 236 member C,FAM#,Xq13.1,2017-01-06,HGNC:52641,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:52641
+FAM236D,family with sequence similarity 236 member D,FAM#,Xq13.1,2017-01-06,HGNC:52642,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:52642
+FAM237A,family with sequence similarity 237 member A,FAM#,2q33.3,2017-03-21,HGNC:52388,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:52388
+FAM237B,family with sequence similarity 237 member B,FAM#,7q21.13,2017-03-21,HGNC:53217,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:53217
+FAM240A,family with sequence similarity 240 member A,FAM#,3p21.31,2017-03-31,HGNC:52390,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:52390
+FAM240B,family with sequence similarity 240 member B,FAM#,9p13.1,2017-03-31,HGNC:53430,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:53430
+FAM240C,family with sequence similarity 240 member C,FAM#,2q37.3,2019-03-20,HGNC:54200,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:54200
+FAM241A,family with sequence similarity 241 member A,FAM#,4q25,2006-08-15,HGNC:26813,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26813
+FAM241B,family with sequence similarity 241 member B,FAM#,10q22.1,2003-11-21,HGNC:23519,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23519
+FAM246A,family with sequence similarity 246 member A,FAM#,22q11.21,2020-03-26,HGNC:54844,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:54844
+FAM246B,family with sequence similarity 246 member B,FAM#,22q11.21,2020-03-26,HGNC:54843,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:54843
+FAM246C,family with sequence similarity 246 member C (gene/pseudogene),FAM#,22q11.21,2020-03-26,HGNC:54842,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:54842
+FAM24A,family with sequence similarity 24 member A,FAM#,10q26.13,2004-05-27,HGNC:23470,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23470
+FAM24B,family with sequence similarity 24 member B,FAM#,10q26.13,2004-05-27,HGNC:23475,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23475
+FAM25A,family with sequence similarity 25 member A,FAM#,10q23.2,2004-05-27,HGNC:23436,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23436
+FAM25C,family with sequence similarity 25 member C,FAM#,10q11.22,2004-05-27,HGNC:23586,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23586
+FAM25G,family with sequence similarity 25 member G,FAM#,10q11.22,2004-05-27,HGNC:23590,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23590
+FAM32A,family with sequence similarity 32 member A,FAM#,19p13.11,2004-02-10,HGNC:24563,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:24563
+FAM3A,FAM3 metabolism regulating signaling molecule A,FAM#,Xq28,2002-06-18,HGNC:13749,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13749
+FAM3B,FAM3 metabolism regulating signaling molecule B,FAM#,21q22.3,2000-05-23,HGNC:1253,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1253
+FAM3C,FAM3 metabolism regulating signaling molecule C,FAM#,7q31.31,2002-06-18,HGNC:18664,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18664
+FAM3D,FAM3 metabolism regulating signaling molecule D,FAM#,3p14.2,2002-06-18,HGNC:18665,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18665
+FAM43A,family with sequence similarity 43 member A,FAM#,3q29,2004-07-28,HGNC:26888,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26888
+FAM43B,family with sequence similarity 43 member B,FAM#,1p36.12,2004-07-28,HGNC:31791,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:31791
+FAM47A,family with sequence similarity 47 member A,FAM#,Xp21.1,2004-08-09,HGNC:29962,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29962
+FAM47B,family with sequence similarity 47 member B,FAM#,Xp21.1,2004-08-09,HGNC:26659,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26659
+FAM47C,family with sequence similarity 47 member C,FAM#,Xp21.1,2006-07-04,HGNC:25301,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25301
+FAM47E,family with sequence similarity 47 member E,FAM#,4q21.1,2008-07-02,HGNC:34343,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:34343
+FAM50A,family with sequence similarity 50 member A,FAM#,Xq28,2004-10-06,HGNC:18786,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18786
+FAM50B,family with sequence similarity 50 member B,FAM#,6p25.2,2004-10-06,HGNC:18789,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18789
+FAM53A,family with sequence similarity 53 member A,FAM#,4p16.3,2005-06-17,HGNC:31860,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:31860
+FAM53B,family with sequence similarity 53 member B,FAM#,10q26.13,2004-03-16,HGNC:28968,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28968
+FAM53C,family with sequence similarity 53 member C,FAM#,5q31.2,2000-07-21,HGNC:1336,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1336
+FAM76A,family with sequence similarity 76 member A,FAM#,1p35.3,2005-08-15,HGNC:28530,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28530
+FAM76B,family with sequence similarity 76 member B,FAM#,11q21,2005-08-15,HGNC:28492,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28492
+FAM78A,family with sequence similarity 78 member A,FAM#,9q34.13,2004-01-06,HGNC:25465,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25465
+FAM78B,family with sequence similarity 78 member B,FAM#,1q24.1,2005-07-18,HGNC:13495,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13495
+FAM81A,family with sequence similarity 81 member A,FAM#,15q22.2,2005-10-21,HGNC:28379,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28379
+FAM81B,family with sequence similarity 81 member B,FAM#,5q15,2005-07-25,HGNC:26335,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26335
+FAM86B1,family with sequence similarity 86 member B1 (gene/pseudogene),FAM#,8p23.1,2005-08-19,HGNC:28268,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28268
+FAM86B2,family with sequence similarity 86 member B2,FAM#,8p23.1,2005-10-04,HGNC:32222,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32222
+FAM89A,family with sequence similarity 89 member A,FAM#,1q42.2,2005-07-14,HGNC:25057,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25057
+FAM89B,family with sequence similarity 89 member B,FAM#,11q13.1,2005-09-13,HGNC:16708,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16708
+FAM8A1,family with sequence similarity 8 member A1,FAM#,6p22.3,2001-08-28,HGNC:16372,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16372
+FAM90A1,family with sequence similarity 90 member A1,FAM#,12p13.31,2005-09-27,HGNC:25526,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25526
+FAM90A10,family with sequence similarity 90 member A10,FAM#,8p23.1,2005-10-04,HGNC:32258,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32258
+FAM90A11,family with sequence similarity 90 member A11,FAM#,8p23.1,2005-10-04,HGNC:32259,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32259
+FAM90A12,family with sequence similarity 90 member A12,FAM#,8p23.1,2005-10-04,HGNC:32260,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32260
+FAM90A13,family with sequence similarity 90 member A13,FAM#,8p23.1,2005-10-05,HGNC:32261,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32261
+FAM90A14,family with sequence similarity 90 member A14,FAM#,8p23.1,2005-10-05,HGNC:32262,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32262
+FAM90A15,family with sequence similarity 90 member A15,FAM#,8p23.1,2005-10-05,HGNC:32263,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32263
+FAM90A16,family with sequence similarity 90 member A16,FAM#,8p23.1,2005-10-05,HGNC:32264,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32264
+FAM90A17,family with sequence similarity 90 member A17,FAM#,8p23.1,2005-10-05,HGNC:32265,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32265
+FAM90A18,family with sequence similarity 90 member A18,FAM#,8p23.1,2005-10-05,HGNC:32266,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32266
+FAM90A19,family with sequence similarity 90 member A19,FAM#,8p23.1,2005-10-05,HGNC:32267,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32267
+FAM90A20,family with sequence similarity 90 member A20,FAM#,8p23.1,2005-10-05,HGNC:32268,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32268
+FAM90A22,family with sequence similarity 90 member A22,FAM#,8p23.1,2005-10-05,HGNC:32270,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32270
+FAM90A23,family with sequence similarity 90 member A23,FAM#,8p23.1,2005-10-05,HGNC:32271,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32271
+FAM90A24,family with sequence similarity 90 member A24,FAM#,8p23.1,2005-10-05,HGNC:32272,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32272
+FAM90A26,family with sequence similarity 90 member A26,FAM#,4p16.1,2012-02-22,HGNC:43746,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:43746
+FAM90A3,family with sequence similarity 90 member A3,FAM#,8p23.1,2005-10-04,HGNC:32251,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32251
+FAM90A5,family with sequence similarity 90 member A5,FAM#,8p23.1,2005-10-04,HGNC:32253,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32253
+FAM90A7,family with sequence similarity 90 member A7,FAM#,8p23.1,2005-10-04,HGNC:32255,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32255
+FAM90A8,family with sequence similarity 90 member A8,FAM#,8p23.1,2005-10-04,HGNC:32256,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32256
+FAM90A9,family with sequence similarity 90 member A9,FAM#,8p23.1,2005-10-04,HGNC:32257,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32257
+FAM91A1,family with sequence similarity 91 member A1,FAM#,8q24.13,2005-10-04,HGNC:26306,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26306
+FAM9A,family with sequence similarity 9 member A,FAM#,Xp22.31,2002-03-25,HGNC:18403,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18403
+FAM9B,family with sequence similarity 9 member B,FAM#,Xp22.31,2002-03-25,HGNC:18404,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18404
+FAM9C,family with sequence similarity 9 member C,FAM#,Xp22.2,2002-03-25,HGNC:18405,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18405
+KIAA0040,KIAA0040,KIAA#,1q25.1,2005-03-17,HGNC:28950,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28950
+KIAA0232,KIAA0232,KIAA#,4p16.1,2007-07-23,HGNC:28992,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28992
+KIAA0319,KIAA0319,KIAA#,6p22.3,2003-11-21,HGNC:21580,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21580
+KIAA0408,KIAA0408,KIAA#,6q22.33,2003-11-21,HGNC:21636,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21636
+KIAA0513,KIAA0513,KIAA#,16q24.1,2004-08-13,HGNC:29058,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29058
+KIAA0586,KIAA0586,KIAA#,14q23.1,2003-11-21,HGNC:19960,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19960
+KIAA0753,KIAA0753,KIAA#,17p13.1,2005-12-13,HGNC:29110,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29110
+KIAA0825,KIAA0825,KIAA#,5q15,2006-11-03,HGNC:28532,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28532
+KIAA0930,KIAA0930,KIAA#,22q13.31,2000-03-29,HGNC:1314,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1314
+KIAA1143,KIAA1143,KIAA#,3p21.31,2005-03-04,HGNC:29198,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29198
+KIAA1191,KIAA1191,KIAA#,5q35.2,2006-01-31,HGNC:29209,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29209
+KIAA1210,KIAA1210,KIAA#,Xq24,2008-10-30,HGNC:29218,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29218
+KIAA1217,KIAA1217,KIAA#,10p12.2-p12.1,2004-02-04,HGNC:25428,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25428
+KIAA1328,KIAA1328,KIAA#,18q12.2,2005-01-11,HGNC:29248,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29248
+KIAA1549,KIAA1549,KIAA#,7q34,2008-04-22,HGNC:22219,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:22219
+KIAA1586,KIAA1586,KIAA#,6p12.1,2003-11-21,HGNC:21360,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21360
+KIAA1614,KIAA1614,KIAA#,1q25.3,2005-05-24,HGNC:29327,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29327
+KIAA1671,KIAA1671,KIAA#,22q11.23,2009-07-09,HGNC:29345,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29345
+KIAA1755,KIAA1755,KIAA#,20q11.23,2007-12-07,HGNC:29372,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29372
+KIAA1958,KIAA1958,KIAA#,9q32,2003-11-18,HGNC:23427,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23427
+KIAA2012,KIAA2012,KIAA#,2q33.1,2014-09-17,HGNC:51250,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:51250
+KIAA2013,KIAA2013,KIAA#,1p36.22,2005-07-13,HGNC:28513,https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28513
