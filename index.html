@@ -73,9 +73,10 @@ label.v{position:absolute;left:-9999px}
 .chr .bar i{display:block;height:100%}
 .chr .bar i+i{border-left:1px solid var(--card)}
 .chr b{width:2.2em;text-align:right;font-variant-numeric:tabular-nums}
-ul.plain{list-style:none;padding:0;margin:0}
-ul.plain li{padding:4px 0;border-bottom:1px solid var(--grid)}
-ul.plain code{font-family:var(--f-mono)}
+.plain{list-style:none;padding:0;margin:0}
+.plain li{padding:4px 0;border-bottom:1px solid var(--grid)}
+.plain code{font-family:var(--f-mono)}
+.papers{margin:6px 0 0;color:var(--ink-2)}
 .muted{color:var(--ink-3);font-size:12px;max-width:65ch}
 footer{color:var(--ink-3);font-size:12px;margin:18px 0 30px}
 </style>
@@ -114,6 +115,12 @@ footer{color:var(--ink-3);font-size:12px;margin:18px 0 30px}
   <div class="chroms" id="chroms"></div>
   <div class="gene" id="chrom-list"></div>
   <p><a id="csv" href="data/still-unnamed.csv" download="still-unnamed.csv">Download the full list as a spreadsheet (CSV)</a></p>
+</section>
+
+<section class="card">
+  <h2>Most written about, still unnamed</h2>
+  <p class="sub" id="studied-s"></p>
+  <ol class="plain" id="studied"></ol>
 </section>
 
 <section class="card">

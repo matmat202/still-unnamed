@@ -209,11 +209,18 @@ function chromHTML(rows) {
     + `</span><b>${fmt(r.genes.length)}</b></button>`).join("");
 }
 
+// Europe PMC's own search for the query fetch_papers.py counted, so a count can be checked
+function epmcURL(query, s) { return "https://europepmc.org/search?query=" + encodeURIComponent(query.split("{s}").join(s)); }
+function papersLine(n) { return n === 0 ? "No paper mentions it in a title or abstract" : `Mentioned in the title or abstract of ${fmt(n)} paper${n > 1 ? "s" : ""}`; }
+
+let PAPERS = null;  // site.papers, set by main(): {asof, query, top, none}
 function geneHTML(g) {
   const link = `https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/${esc(g.id)}`;
+  const pm = g.still && typeof g.pm === "number" && PAPERS
+    ? `<p class="papers">${papersLine(g.pm)} (<a href="${esc(epmcURL(PAPERS.query, g.s))}">Europe PMC</a>, ${esc(PAPERS.asof)}).</p>` : "";
   return `<div><span class="sym">${esc(g.s)}</span> · ${esc(g.n)} · ${esc(g.loc)} · <a href="${link}">HGNC</a>`
     + ` · <a href="#${esc(encodeURIComponent(g.s))}" class="share">link to this gene</a></div>`
-    + `<ul class="hist">${story(g).map(l => `<li>${esc(l)}</li>`).join("")}</ul>`;
+    + `<ul class="hist">${story(g).map(l => `<li>${esc(l)}</li>`).join("")}</ul>` + pm;
 }
 
 // A miss says what was searched (only the genes that ever had a placeholder symbol), so a
@@ -292,7 +299,19 @@ async function main() {
   // tap a gene to open its history in the lookup above
   const rows = byChrom(await load()), chr = document.getElementById("chroms"), list = document.getElementById("chrom-list");
   chr.innerHTML = chromHTML(rows);
-  document.getElementById("csv").textContent = `Download all ${fmt(site.still)} as a spreadsheet (CSV): symbol, name, location, date approved, HGNC link`;
+  document.getElementById("csv").textContent = `Download all ${fmt(site.still)} as a spreadsheet (CSV): symbol, name, location, date approved, HGNC link`
+    + (site.papers ? ", papers" : "");
+  // the still-unnamed genes papers mention most: the likeliest to be named next, and the
+  // ones a newcomer to a gene can read up on
+  if (site.papers) {
+    PAPERS = site.papers;
+    const by = new Map(genes.map(g => [g.s, g]));
+    document.getElementById("studied-s").textContent = `Counted by how many papers mention the symbol in their title or abstract`
+      + ` (Europe PMC, ${site.papers.asof}). ${fmt(site.papers.none)} of the ${fmt(site.still)} appear in none.`;
+    document.getElementById("studied").innerHTML = site.papers.top.map(s => by.get(s)).map(g =>
+      `<li><a href="#${esc(encodeURIComponent(g.s))}"><code><b>${esc(g.s)}</b></code></a> <span class="muted">${esc(g.loc)}</span>`
+      + ` · <a href="${esc(epmcURL(site.papers.query, g.s))}">${fmt(g.pm)} paper${g.pm > 1 ? "s" : ""}</a></li>`).join("");
+  }
   chr.addEventListener("click", e => {
     const b = e.target.closest("button[data-chr]");
     if (!b) return;
@@ -317,5 +336,5 @@ async function main() {
   await fromHash();
 }
 
-if (typeof module !== "undefined") module.exports = { chartStart, peakYear, yearLine, stack, lookup, prefixed, story, chromOf, byChrom, symFromHash, ROOTS };
+if (typeof module !== "undefined") module.exports = { epmcURL, papersLine, chartStart, peakYear, yearLine, stack, lookup, prefixed, story, chromOf, byChrom, symFromHash, ROOTS };
 else main();
