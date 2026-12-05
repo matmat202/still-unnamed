@@ -213,6 +213,30 @@ function chromHTML(rows) {
 function epmcURL(query, s) { return "https://europepmc.org/search?query=" + encodeURIComponent(query.split("{s}").join(s)); }
 function papersLine(n) { return n === 0 ? "No paper mentions it in a title or abstract" : `Mentioned in the title or abstract of ${fmt(n)} paper${n > 1 ? "s" : ""}`; }
 
+// Does being written about predict a name? site.predict (build.predict_bands): every gene that
+// was a placeholder on a cohort date, banded by papers mentioning it BEFORE that date, and how
+// many of each band have been named since. Fixed before the outcome, so not conditioned on it.
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const longDate = d => `${+d.slice(8, 10)} ${MONTHS[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}`;
+const pct = (k, n) => Math.round(100 * k / n) + "%";
+const bandLabel = b => b.hi === null ? `${b.lo} or more` : b.lo === b.hi ? (b.lo ? fmt(b.lo) : "none") : `${b.lo}-${b.hi}`;
+function predictLine(predict) {
+  const R = Object.keys(predict).sort().pop(), bands = predict[R];
+  const none = bands[0], top = bands[bands.length - 1], n = bands.reduce((t, b) => t + b.n, 0);
+  const lead = top.named / top.n <= none.named / none.n ? "Being written about has not meant being named next."
+    : "So far, the genes more written about have been named more often.";
+  return `${lead} Of the ${fmt(n)} genes that were placeholders on ${longDate(R)}, ${pct(none.named, none.n)} of the ${fmt(none.n)}`
+    + ` that no paper had mentioned have been named since, and ${pct(top.named, top.n)} of the ${fmt(top.n)} that ${bandLabel(top)}`
+    + ` papers had (papers before ${R.slice(0, 4)}).`;
+}
+function predictTable(predict) {
+  const Rs = Object.keys(predict).sort();
+  return `<table><thead><tr><th>Papers</th>${Rs.map(R => `<th>On ${esc(R)}</th>`).join("")}</tr></thead><tbody>`
+    + predict[Rs[0]].map((b, i) => `<tr><td>${esc(bandLabel(b))}</td>`
+      + Rs.map(R => { const x = predict[R][i]; return `<td>${fmt(x.named)} of ${fmt(x.n)} (${pct(x.named, x.n)})</td>`; }).join("") + "</tr>").join("")
+    + "</tbody></table>";
+}
+
 let PAPERS = null;  // site.papers, set by main(): {asof, query, top, none}
 function geneHTML(g) {
   const link = `https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/${esc(g.id)}`;
@@ -301,8 +325,8 @@ async function main() {
   chr.innerHTML = chromHTML(rows);
   document.getElementById("csv").textContent = `Download all ${fmt(site.still)} as a spreadsheet (CSV): symbol, name, location, date approved, HGNC link`
     + (site.papers ? ", papers" : "");
-  // the still-unnamed genes papers mention most: the likeliest to be named next, and the
-  // ones a newcomer to a gene can read up on
+  // the still-unnamed genes papers mention most: the ones a newcomer to a gene can read up on
+  // (not the likeliest to be named next: predictLine says what being written about has meant)
   if (site.papers) {
     PAPERS = site.papers;
     const by = new Map(genes.map(g => [g.s, g]));
@@ -311,6 +335,11 @@ async function main() {
     document.getElementById("studied").innerHTML = site.papers.top.map(s => by.get(s)).map(g =>
       `<li><a href="#${esc(encodeURIComponent(g.s))}"><code><b>${esc(g.s)}</b></code></a> <span class="muted">${esc(g.loc)}</span>`
       + ` · <a href="${esc(epmcURL(site.papers.query, g.s))}">${fmt(g.pm)} paper${g.pm > 1 ? "s" : ""}</a></li>`).join("");
+  }
+  if (site.predict) {
+    document.getElementById("predict-s").textContent = predictLine(site.predict);
+    document.getElementById("predict").innerHTML = predictTable(site.predict);
+    document.getElementById("predict-more").hidden = false;
   }
   chr.addEventListener("click", e => {
     const b = e.target.closest("button[data-chr]");
@@ -336,5 +365,5 @@ async function main() {
   await fromHash();
 }
 
-if (typeof module !== "undefined") module.exports = { epmcURL, papersLine, chartStart, peakYear, yearLine, stack, lookup, prefixed, story, chromOf, byChrom, symFromHash, ROOTS };
+if (typeof module !== "undefined") module.exports = { predictLine, predictTable, epmcURL, papersLine, chartStart, peakYear, yearLine, stack, lookup, prefixed, story, chromOf, byChrom, symFromHash, ROOTS };
 else main();
