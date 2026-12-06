@@ -191,11 +191,13 @@ function yearLine(yr) {
 function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 
 const HITS = 12;
-// `where`: in a list that is all placeholders on one chromosome, say the band instead
+// `where`: in a list that is all placeholders on one chromosome, say the band instead, and
+// how much has been written about each, so a reader can pick one to read up on from the list
 function hitsHTML(hits, cap, where) {
   return `<ul class="hits">${hits.slice(0, cap).map(([g]) => `<li><button type="button" data-s="${esc(g.s)}">`
     + `<code>${esc([...g.p, g.s].join(" → "))}</code>`
-    + (where ? ` <span class="muted">${esc(g.loc)}</span>` : g.still ? ' <span class="muted">still a placeholder</span>' : "")
+    + (where ? ` <span class="muted">${esc(g.loc)}${PAPERS && typeof g.pm === "number" ? ` · ${papersShort(g.pm)}` : ""}</span>`
+      : g.still ? ' <span class="muted">still a placeholder</span>' : "")
     + `</button></li>`).join("")}</ul>`
     + (hits.length > cap ? `<p class="muted">and ${fmt(hits.length - cap)} more: keep typing.</p>` : "");
 }
@@ -211,6 +213,12 @@ function chromHTML(rows) {
 
 // Europe PMC's own search for the query fetch_papers.py counted, so a count can be checked
 function epmcURL(query, s) { return "https://europepmc.org/search?query=" + encodeURIComponent(query.split("{s}").join(s)); }
+const papersShort = n => n === 0 ? "no papers" : `${fmt(n)} paper${n > 1 ? "s" : ""}`;
+// A chromosome's genes in the order asked for: as byChrom sorted them, or most papers first
+// (ties keep that order, so equal counts still read C1orf before FAM before KIAA, 2 before 10)
+function chromOrder(genes, byPapers) {
+  return byPapers ? genes.map((g, i) => [g, i]).sort((a, b) => (b[0].pm || 0) - (a[0].pm || 0) || a[1] - b[1]).map(([g]) => g) : genes;
+}
 function papersLine(n) { return n === 0 ? "No paper mentions it in a title or abstract" : `Mentioned in the title or abstract of ${fmt(n)} paper${n > 1 ? "s" : ""}`; }
 
 // Does being written about predict a name? site.predict (build.predict_bands): every gene that
@@ -352,11 +360,20 @@ async function main() {
       return;
     }
     b.setAttribute("aria-expanded", "true");
-    list.innerHTML = `<p class="muted">Still unnamed on chromosome ${esc(r.chr)}: ${fmt(r.genes.length)}</p>`
-      + hitsHTML(r.genes.map(g => [g, g.s]), Infinity, true);
+    shown = r;
+    showChrom(false);
     list.scrollIntoView({ block: "nearest" });
   });
+  let shown = null;  // the open chromosome's row, re-listed when its order is switched
+  const showChrom = byPapers => {
+    list.innerHTML = `<p class="muted">Still unnamed on chromosome ${esc(shown.chr)}: ${fmt(shown.genes.length)}</p>`
+      + (PAPERS ? `<p class="order">Order: <button type="button" data-order="name" aria-pressed="${!byPapers}">A–Z</button>`
+        + ` <button type="button" data-order="papers" aria-pressed="${byPapers}">most papers first</button></p>` : "")
+      + hitsHTML(chromOrder(shown.genes, byPapers).map(g => [g, g.s]), Infinity, true);
+  };
   list.addEventListener("click", e => {
+    const o = e.target.closest("button[data-order]");
+    if (o) { showChrom(o.dataset.order === "papers"); return; }
     const b = e.target.closest("button[data-s]");
     if (b) { q.value = b.dataset.s; run(); q.scrollIntoView({ block: "center" }); }
   });
@@ -365,5 +382,5 @@ async function main() {
   await fromHash();
 }
 
-if (typeof module !== "undefined") module.exports = { predictLine, predictTable, epmcURL, papersLine, chartStart, peakYear, yearLine, stack, lookup, prefixed, story, chromOf, byChrom, symFromHash, ROOTS };
+if (typeof module !== "undefined") module.exports = { chromOrder, papersShort, predictLine, predictTable, epmcURL, papersLine, chartStart, peakYear, yearLine, stack, lookup, prefixed, story, chromOf, byChrom, symFromHash, ROOTS };
 else main();
