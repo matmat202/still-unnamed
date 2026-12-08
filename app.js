@@ -265,6 +265,27 @@ function missHTML(t, n) {
     + `<p><a class="hgnc-search" href="${link}">Look up ${T} on HGNC</a></p>`;
 }
 
+// A miss on a symbol that LOOKS like a placeholder (others.json) says why it is not counted,
+// rather than that it never was one: its gene is not protein-coding (C1orf220, FAM30A, a
+// pseudogene once called FAM108A2), or the symbol is built on a placeholder with a suffix
+// (KIAA0319L, FAM120AOS), in which case the root it is built on opens from here if it is counted.
+const LOOSE = /^(C(\d+|X|Y)orf\d+|FAM\d+[A-Z]?\d*|KIAA\d+)/i;
+const BARE = [/^C(\d+|X|Y)orf\d+$/i, /^FAM\d+[A-Z]?\d*$/i, /^KIAA\d+$/i];
+const GROUP = { "pseudogene": "a pseudogene", "non-coding RNA": "a non-coding RNA gene" };
+function otherHTML(o, t, genes) {
+  const T = t.trim().toUpperCase(), hit = [o.s, ...o.p].find(s => s.toUpperCase() === T) || o.s;
+  const link = `https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/${esc(o.id)}`;
+  const head = `<div><span class="sym">${esc(o.s)}</span> · ${esc(o.n)} · <a href="${link}">HGNC</a></div>`
+    + (hit !== o.s ? `<ul class="hist"><li>previously ${esc(hit)}</li></ul>` : "");
+  if (o.g !== "protein-coding gene")
+    return head + `<p class="muted">${esc(hit)} has a placeholder symbol, but on ${esc(GROUP[o.g] || `a locus HGNC groups as “${o.g}”`)}, `
+      + `not a protein-coding gene, and only protein-coding genes are counted here.</p>`;
+  const base = (hit.match(LOOSE) || [hit])[0], r = lookup(genes, base);
+  return head + (BARE.some(b => b.test(hit)) ? "" : `<p class="muted">${esc(hit)} is built on the placeholder ${esc(base)} with a suffix `
+      + `(“${esc(hit.slice(base.length))}”), so it is not counted: only bare C#orf#, FAM# and KIAA# symbols are.</p>`)
+    + (r ? `<p class="muted">${esc(base)} itself is:</p>` + hitsHTML([[r, base]], 1) : "");
+}
+
 async function main() {
   const site = await (await fetch("data/site.json")).json();
   document.getElementById("still").textContent = fmt(site.still);
@@ -298,14 +319,18 @@ async function main() {
   document.getElementById("excel").innerHTML = ex.renamed.map(g =>
     `<li><code>${esc(g.p.join(", "))}</code> → <code><b>${esc(g.s)}</b></code> <span class="muted">${esc(g.c)}</span></li>`).join("");
 
-  let genes = null;
+  let genes = null, others = null;
   const load = async () => genes = genes || await (await fetch("data/genes.json")).json();
+  // fetched on the first miss only: 0.1 MB nobody who finds their gene needs
+  const loadOthers = async () => others = others || await (await fetch("data/others.json")).json();
   const q = document.getElementById("q"), out = document.getElementById("gene");
   const run = async () => {
     await load();
     const t = q.value.trim(), g = lookup(genes, t), hits = prefixed(genes, t, g);
     const T = esc(t.toUpperCase());
-    out.innerHTML = !t ? "" : g ? geneHTML(g)
+    const o = t && !g && LOOSE.test(t) ? lookup(await loadOthers(), t) : null;
+    if (q.value.trim() !== t) return;  // typed on while others.json loaded: that keystroke's run answers
+    out.innerHTML = !t ? "" : g || o ? (g ? geneHTML(g) : otherHTML(o, t, genes))
         + (hits.length ? `<p class="muted">Also starting with ${T}:</p>` + hitsHTML(hits, 6) : "")
       : hits.length ? `<p class="muted">${fmt(hits.length)} gene${hits.length > 1 ? "s" : ""} start${hits.length > 1 ? "" : "s"} with ${T}:</p>` + hitsHTML(hits, HITS)
       : missHTML(t, genes.length);
