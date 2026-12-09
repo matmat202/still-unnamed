@@ -197,9 +197,15 @@ function hitsHTML(hits, cap, where) {
   return `<ul class="hits">${hits.slice(0, cap).map(([g]) => `<li><button type="button" data-s="${esc(g.s)}">`
     + `<code>${esc([...g.p, g.s].join(" → "))}</code>`
     + (where ? ` <span class="muted">${esc(g.loc)}${PAPERS && typeof g.pm === "number" ? ` · ${papersShort(g.pm)}` : ""}</span>`
-      : g.still ? ' <span class="muted">still a placeholder</span>' : "")
+      : g.still ? ` <span class="muted">still a placeholder${PAPERS && typeof g.pm === "number" ? ` · ${papersShort(g.pm)}` : ""}</span>` : "")
     + `</button></li>`).join("")}</ul>`
-    + (hits.length > cap ? `<p class="muted">and ${fmt(hits.length - cap)} more: keep typing.</p>` : "");
+    + (hits.length > cap ? `<p class="muted"><button type="button" class="all" data-all>Show all ${fmt(hits.length)}</button> or keep typing.</p>` : "");
+}
+
+// How the hits spell what was typed ("fam" -> "FAM", "c12orf" -> "C12orf"): every hit's
+// matched symbol starts with it, case aside, so the first one's opening letters are it
+function typedAs(hits, t) {
+  return hits.length ? hits[0][1].slice(0, t.length) : t.toUpperCase();
 }
 
 function chromHTML(rows) {
@@ -324,15 +330,16 @@ async function main() {
   // fetched on the first miss only: 0.1 MB nobody who finds their gene needs
   const loadOthers = async () => others = others || await (await fetch("data/others.json")).json();
   const q = document.getElementById("q"), out = document.getElementById("gene");
+  let all = false;  // "Show all N" was tapped for this query; typing resets it
   const run = async () => {
     await load();
     const t = q.value.trim(), g = lookup(genes, t), hits = prefixed(genes, t, g);
-    const T = esc(t.toUpperCase());
+    const T = esc(typedAs(hits, t)), cap = all ? Infinity : null;
     const o = t && !g && LOOSE.test(t) ? lookup(await loadOthers(), t) : null;
     if (q.value.trim() !== t) return;  // typed on while others.json loaded: that keystroke's run answers
     out.innerHTML = !t ? "" : g || o ? (g ? geneHTML(g) : otherHTML(o, t, genes))
-        + (hits.length ? `<p class="muted">Also starting with ${T}:</p>` + hitsHTML(hits, 6) : "")
-      : hits.length ? `<p class="muted">${fmt(hits.length)} gene${hits.length > 1 ? "s" : ""} start${hits.length > 1 ? "" : "s"} with ${T}:</p>` + hitsHTML(hits, HITS)
+        + (hits.length ? `<p class="muted">Also starting with ${T}:</p>` + hitsHTML(hits, cap || 6) : "")
+      : hits.length ? `<p class="muted">${fmt(hits.length)} gene${hits.length > 1 ? "s" : ""} start${hits.length > 1 ? "" : "s"} with ${T}:</p>` + hitsHTML(hits, cap || HITS)
       : missHTML(t, genes.length);
     // the address names the gene on screen, so it can be bookmarked, shared or reloaded;
     // replaceState, so typing a symbol does not stack one Back step per keystroke
@@ -349,8 +356,9 @@ async function main() {
   };
   window.addEventListener("hashchange", fromHash);
   out.addEventListener("click", e => {
+    if (e.target.closest("button[data-all]")) { all = true; run(); return; }
     const b = e.target.closest("button[data-s]");
-    if (b) { q.value = b.dataset.s; run(); }
+    if (b) { q.value = b.dataset.s; all = false; run(); }
   });
   // where the still-unnamed genes are: one row per chromosome; tap one to list its genes,
   // tap a gene to open its history in the lookup above
@@ -403,9 +411,9 @@ async function main() {
     if (b) { q.value = b.dataset.s; run(); q.scrollIntoView({ block: "center" }); }
   });
   document.getElementById("f").addEventListener("submit", e => { e.preventDefault(); run(); });
-  q.addEventListener("input", () => { if (q.value.trim().length >= 3) run(); else out.innerHTML = ""; });
+  q.addEventListener("input", () => { all = false; if (q.value.trim().length >= 3) run(); else out.innerHTML = ""; });
   await fromHash();
 }
 
-if (typeof module !== "undefined") module.exports = { chromOrder, papersShort, predictLine, predictTable, epmcURL, papersLine, chartStart, peakYear, yearLine, stack, lookup, prefixed, story, chromOf, byChrom, symFromHash, ROOTS };
+if (typeof module !== "undefined") module.exports = { typedAs, chromOrder, papersShort, predictLine, predictTable, epmcURL, papersLine, chartStart, peakYear, yearLine, stack, lookup, prefixed, story, chromOf, byChrom, symFromHash, ROOTS };
 else main();
