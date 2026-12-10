@@ -82,6 +82,7 @@ label.v{position:absolute;left:-9999px}
 .order button{font:inherit;font-size:13px;min-height:32px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--accent);cursor:pointer}
 .order button[aria-pressed=true]{background:var(--grid);color:var(--ink);font-weight:600}
 .muted{color:var(--ink-3);font-size:12px;max-width:65ch}
+.dl{max-width:65ch}
 footer{color:var(--ink-3);font-size:12px;margin:18px 0 30px}
 </style>
 </head>
@@ -118,7 +119,7 @@ footer{color:var(--ink-3);font-size:12px;margin:18px 0 30px}
   <p class="sub">Still-placeholder genes on each chromosome, coloured as in the chart. Tap one to list them.</p>
   <div class="chroms" id="chroms"></div>
   <div class="gene" id="chrom-list"></div>
-  <p><a id="csv" href="data/still-unnamed.csv" download="still-unnamed.csv">Download the full list as a spreadsheet (CSV)</a></p>
+  <p class="dl"><a id="csv" href="data/still-unnamed.csv" download="still-unnamed.csv">Download the full list as a spreadsheet (CSV)</a></p>
 </section>
 
 <section class="card">
