@@ -292,6 +292,28 @@ function otherHTML(o, t, genes) {
     + (r ? `<p class="muted">${esc(base)} itself is:</p>` + hitsHTML([[r, base]], 1) : "");
 }
 
+// A miss on one of the Excel panel's genes (SEPT1, MARCHF1, FEB3) is not a dead end: the
+// page lists them, so the lookup says what happened to the one typed, by old or new symbol.
+function excelHit(ex, q) {
+  q = q.trim().toUpperCase();
+  if (!q || !ex) return null;
+  const is = g => g.s.toUpperCase() === q || g.p.some(p => p.toUpperCase() === q);
+  const r = ex.renamed.find(is), m = (ex.merged || []).find(is);
+  return r ? { g: r, merged: false } : m ? { g: m, merged: true } : null;
+}
+function excelHTML(x, t, n) {
+  const g = x.g, T = t.trim().toUpperCase(), hit = [g.s, ...g.p].find(s => s.toUpperCase() === T) || g.s;
+  const link = g.id ? ` · <a href="https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/${esc(g.id)}">HGNC</a>` : "";
+  const head = `<div><span class="sym">${esc(g.s)}</span> · ${esc(g.n)}${link}</div>`;
+  const not = `None of its symbols was ever a placeholder, so it is not counted here.`;
+  return head + (x.merged
+    ? `<p class="muted">${esc(g.p.join(", "))} looks like a date, but it was an older locus symbol that turned out to be ${esc(g.s)}, `
+      + `and ${esc(g.s)} itself was never renamed. ${not}</p>`
+    : `<ul class="hist"><li>renamed ${esc(g.s)} from ${esc(g.p.join(", "))} on ${esc(g.c)}</li></ul>`
+      + `<p class="muted">${esc(g.s)} is one of the ${fmt(n)} genes HGNC renamed because spreadsheets read its old symbol `
+      + `${esc(g.p.includes(hit) ? hit : g.p[g.p.length - 1])} as a date (see “The genes Excel turned into dates” below). ${not}</p>`);
+}
+
 async function main() {
   const site = await (await fetch("data/site.json")).json();
   document.getElementById("still").textContent = fmt(site.still);
@@ -323,7 +345,7 @@ async function main() {
       + ` (${ex.merged.length > 1 ? "those genes were" : `${ex.merged[0].s} itself was`} never renamed). ` : "")
     + `${ex.still.length ? `Still at risk: ${ex.still.join(", ")}.` : "No current symbol still looks like a date."}`;
   document.getElementById("excel").innerHTML = ex.renamed.map(g =>
-    `<li><code>${esc(g.p.join(", "))}</code> → <code><b>${esc(g.s)}</b></code> <span class="muted">${esc(g.c)}</span></li>`).join("");
+    `<li><code>${esc(g.p.join(", "))}</code> → <a href="#${esc(encodeURIComponent(g.s))}"><code><b>${esc(g.s)}</b></code></a> <span class="muted">${esc(g.c)}</span></li>`).join("");
 
   let genes = null, others = null;
   const load = async () => genes = genes || await (await fetch("data/genes.json")).json();
@@ -336,14 +358,15 @@ async function main() {
     const t = q.value.trim(), g = lookup(genes, t), hits = prefixed(genes, t, g);
     const T = esc(typedAs(hits, t)), cap = all ? Infinity : null;
     const o = t && !g && LOOSE.test(t) ? lookup(await loadOthers(), t) : null;
+    const x = t && !g && !o && !hits.length ? excelHit(ex, t) : null;
     if (q.value.trim() !== t) return;  // typed on while others.json loaded: that keystroke's run answers
     out.innerHTML = !t ? "" : g || o ? (g ? geneHTML(g) : otherHTML(o, t, genes))
         + (hits.length ? `<p class="muted">Also starting with ${T}:</p>` + hitsHTML(hits, cap || 6) : "")
       : hits.length ? `<p class="muted">${fmt(hits.length)} gene${hits.length > 1 ? "s" : ""} start${hits.length > 1 ? "" : "s"} with ${T}:</p>` + hitsHTML(hits, cap || HITS)
-      : missHTML(t, genes.length);
+      : x ? excelHTML(x, t, ex.renamed.length) : missHTML(t, genes.length);
     // the address names the gene on screen, so it can be bookmarked, shared or reloaded;
     // replaceState, so typing a symbol does not stack one Back step per keystroke
-    const want = g ? "#" + encodeURIComponent(g.s) : "";
+    const want = g || x ? "#" + encodeURIComponent((g || x.g).s) : "";
     if (location.hash !== want) history.replaceState(null, "", location.pathname + location.search + want);
   };
   // open the gene a link names (…/still-unnamed/#C12orf54), on arrival and on a hash link
@@ -415,5 +438,5 @@ async function main() {
   await fromHash();
 }
 
-if (typeof module !== "undefined") module.exports = { typedAs, chromOrder, papersShort, predictLine, predictTable, epmcURL, papersLine, chartStart, peakYear, yearLine, stack, lookup, prefixed, story, chromOf, byChrom, symFromHash, ROOTS };
+if (typeof module !== "undefined") module.exports = { typedAs, chromOrder, papersShort, predictLine, predictTable, excelHit, excelHTML, epmcURL, papersLine, chartStart, peakYear, yearLine, stack, lookup, prefixed, story, chromOf, byChrom, symFromHash, ROOTS };
 else main();
